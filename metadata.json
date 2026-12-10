@@ -1,0 +1,6 @@
+{
+  "name": "TruthScan",
+  "description": "AI-powered news verification platform to separate facts from misinformation with grounded claim analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
